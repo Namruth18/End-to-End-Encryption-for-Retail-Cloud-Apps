@@ -1,0 +1,8 @@
+services:
+  - type: web
+    name: REPLACE_WITH_YOUR_EXISTING_RENDER_SERVICE_NAME
+    runtime: python
+    branch: main
+    rootDir: backend
+    buildCommand: pip install -r requirements.txt
+    startCommand: python app.py
